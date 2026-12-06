@@ -88,7 +88,7 @@ Workouts read from Apple Health on the iPhone, if you allow it (see Sections 5.4
 * GPS route data recorded with the workout, used to draw a map and splits in the workout detail view
 * For the time of each workout only: step count (to show running cadence), the running-form figures an Apple Watch records (running power, stride length, ground contact time and vertical oscillation), and swimming lengths, stroke counts and stroke styles
 
-From these the App works out splits, heart-rate zones and comparisons with your earlier workouts, on your iPhone. It remembers the highest heart rate seen in your workouts as the reference for the zones. Route points and per-workout figures are cached in a local file on your iPhone so the detail view opens quickly; that cache is left out of device backups and rebuilt from Apple Health when needed.
+From these the App works out splits, heart-rate zones and comparisons with your earlier workouts, on your iPhone. The zones are shares of a maximum heart rate: one you enter yourself (directly or worked out from an age you type in, which is not stored), or else an estimate from the highest heart rate seen in your workouts. Both values are kept only on your iPhone. Route points and per-workout figures are cached in a local file on your iPhone so the detail view opens quickly; that cache is left out of device backups and rebuilt from Apple Health when needed.
 
 When you first enable this, the App imports a recent window of workouts and keeps up with new ones from then on. You can import further back from the App's settings.
 

@@ -77,7 +77,7 @@ Workout plans, suggested exercises and weights, estimated one-rep-max figures, r
 
 TRAINING CARRIES A RISK OF INJURY. You decide what you lift and how you train, and you do so at your own risk. If you are new to exercise, returning from injury or illness, pregnant, or have any medical condition, speak to a doctor or a qualified professional first. Stop if something hurts.
 
-Distances, paces, durations, calories, heart rate, routes, running-form figures and swim strokes of workouts imported from Apple Health come from Apple Health and the device that recorded them. Their accuracy is a property of that device, not of the Apps. Heart-rate zones are shares of the highest heart rate seen in your workouts, not of a measured maximum, and are only a rough guide.
+Distances, paces, durations, calories, heart rate, routes, running-form figures and swim strokes of workouts imported from Apple Health come from Apple Health and the device that recorded them. Their accuracy is a property of that device, not of the Apps. Heart-rate zones are shares of a maximum heart rate you enter or that the App estimates, not of a measured maximum, and are only a rough guide.
 
 ### 5.6 Apple Intelligence features
 
