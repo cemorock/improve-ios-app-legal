@@ -1,316 +1,339 @@
-# Privacy Policy — Improve: Budget, Habits & More
-Version: 1.4 Effective date: 05.10.2026 Last updated: 05.10.2026
+# Privacy Policy — Improve: Budget, Habits & More (iPhone and Mac)
 
-##  1. The short version
-Improve: Budget, Habits & More is a free app made by one person. It has no servers, no user accounts, and no analytics or advertising SDKs.
-* Everything you enter stays on your device, in the app's private storage.
-* If you are signed in to iCloud, your data also syncs to your own private iCloud account so it is available on your other devices. It goes to Apple, not to me. Sync is always on and follows your system iCloud settings; there is no separate switch inside the app.
-* I cannot see your habits, expenses, workouts, health data, or locations. There is no mechanism by which I could — I do not operate a backend, and Apple's private CloudKit database is not accessible to app developers.
-* If you allow it, the app reads workouts from Apple Health to show them alongside the ones you log by hand. Health data is kept **only on your device** and is never synced through the app or sent anywhere.
-* The only outbound network request the app makes on its own is to a public currency-exchange-rate service, to convert between currencies. It sends only currency codes — no amounts, no personal data.
+Version: 2.0 Effective date: 28.11.2026 Last updated: 28.11.2026
+
+## 1. The short version
+
+Improve: Budget, Habits & More for iPhone and the Improve app for Mac (together "the Apps") are free apps made by one person. They have no servers, no user accounts, and no analytics or advertising SDKs.
+
+* Everything you enter stays on your devices, in the Apps' private storage.
+* If you are signed in to iCloud, your data also syncs through your own private iCloud account, so your iPhone and Mac show the same data. It goes to Apple, not to me. There is no separate sync switch inside the Apps.
+* I cannot see your expenses, budgets, plans, workouts, health data, or locations. There is no mechanism by which I could — I do not operate a backend, and Apple's private CloudKit database is not accessible to app developers.
+* If you allow it, the iPhone App reads workouts from Apple Health. Health data is kept ONLY on your iPhone. The Apps never sync it, show it on the Mac, or send it anywhere; it leaves your iPhone only if you export your training yourself (Section 4.7).
+* Bank statements you import on the Mac are read on your Mac and then discarded. Only the bookings you choose to import are saved.
+* Apple Intelligence features run on your device. Your data is not sent to me, to Apple, or to any other AI provider for them.
+* The Apps contact the internet on their own only for currency exchange rates and, on the iPhone, for Apple Maps map images — plus town names on the spending map if you switch that on. Details in Section 7.
+
 The rest of this document explains that in detail, because some laws require it.
 
 ## 2. Who is responsible
-The person responsible for this app (the "data controller" under the EU General Data Protection Regulation and the Swiss Federal Act on Data Protection) is:
-Cedric Bauer Switzerland Email: support@cedric-bauer.ch
+
+The person responsible for the Apps (the "data controller" under the EU General Data Protection Regulation and the Swiss Federal Act on Data Protection) is:
+
+Cedric Bauer
+
+Switzerland
+
+Email: support@cedric-bauer.ch
+
 Referred to below as "I", "me", or "the developer".
+
 I have not appointed a Data Protection Officer, and am not required to.
 
 ## 3. What this policy covers
-This policy covers the Improve: Budget, Habits & More iOS application distributed through the Apple App Store and TestFlight.
-It does not cover:
-* Apple's own services — iCloud, the App Store, TestFlight, Sign in with Apple ID, and iOS itself. Those are governed by Apple's Privacy Policy.
 
-## 4. What data the app handles
-All of the following is data you create. None of it is collected from you, purchased, or inferred from other sources.
-### 4.1 Habits
-* Habit names, icons, and colors
-* Start/stop timestamps and session durations
-* Weekly and historical time totals
-* To-do items, their text, and completion state
-### 4.2 Budget
-* Expense amounts, currencies, dates, and free-text descriptions
-* Categories, projects, and per-category monthly budget limits
-* Recurring-expense rules and schedules
-* Optional: the approximate location where an expense was recorded, if you
-  grant location access and enable location tagging. The App reads your location
-  only while it is open and you are creating or editing an expense. This is
-  stored as coordinates on your device. Where a country is shown, it is worked
-  out on your device from map boundary data bundled inside the App — coordinates
-  are never sent to a geocoding or address-lookup service
-* Your chosen base currency and the exchange rate applied at the time an expense was saved
-### 4.3 Workouts
-Workouts you log in the App:
-* Exercises, sets, repetitions, weights, and rest times
+This policy covers Improve: Budget, Habits & More for iPhone and the Improve app for Mac, distributed through the Apple App Store and TestFlight.
+
+It does not cover:
+
+* Apple's own services — iCloud, Apple Health, Apple Intelligence, Apple Maps, the App Store, TestFlight, your Apple Account, iOS and macOS. Those are governed by Apple's Privacy Policy.
+* Files you export from the Apps once they are saved outside them (see Section 4.7).
+
+## 4. What data the apps handle
+
+All of the following is data you create or choose to import. None of it is collected from you, purchased, or inferred from other sources.
+
+### 4.1 Money
+
+* Expenses: amounts, currencies, dates, descriptions, categories, projects, and whether an expense is left out of analysis
+* Categories, projects, budget limits, and recurring and yearly costs with their schedules
+* Your plan: income sources, income entries, savings buckets and their balances, transfers between buckets, set-asides, buffer, excluded date ranges, and period settlements
+* Optional: the approximate location where an expense was recorded, if you grant location access on the iPhone and enable location tagging (see Section 8.1)
+* Your base currency and the exchange rate applied when an expense was saved
+* Optional: if you set up the Apple Pay automation (Section 8.5), the shop name, amount and currency of each Apple Pay payment, handed to the iPhone App by the Shortcuts app
+
+### 4.2 Bank statement import (Mac)
+
+When you import a statement, the Mac App reads the file you choose (PDF or CSV) to find the bookings in it: dates, descriptions, amounts and balances.
+
+* The file is read on your Mac and kept in memory only while the import window is open. It is not copied, stored, or sent anywhere.
+* Only the bookings you choose to import are saved, as expenses or income like any other entry — and synced like them.
+* If you correct an existing expense or recurring cost to the bank's amount during an import, that change is saved and synced.
+* Categorisation rules ("text contains X → category Y") you create are stored only on that Mac.
+* If the reader cannot understand a PDF, you can copy its "reader details" (the text it read, with positions) to the clipboard. Nothing is sent automatically — what you do with that text is up to you, and it contains your statement's content.
+
+### 4.3 Tax estimate (Mac)
+
+If you use the tax estimate, it handles what you enter: tax year, marital status, children's birth years and childcare costs, salary, other income, commuting and lunch details, pension and pillar 3a contributions, deductions, and the tax you owe.
+
+* These answers are stored only on that Mac, in the App's local settings. They are not synced to iCloud and not sent anywhere.
+* You can delete a saved estimate in the Taxes screen at any time.
+
+### 4.4 Workouts
+
+Workouts you log in the iPhone App (shown on the Mac too, through iCloud):
+
+* Exercises, sets, repetitions, weights, durations, and rest times
 * Session start and end times and durations
 * Workout plans, cycles, and slot assignments
-* Custom exercises you create and any notes you add
+* Custom exercises, any notes you add, and video links you attach to exercises
 
-Workouts read from Apple Health, if you allow it (see Sections 5.4 and 8.3):
+Workouts read from Apple Health on the iPhone, if you allow it (see Sections 5.4 and 8.3):
+
 * Workout type (for example run, swim, hike), start and end time, and duration
-* Distance, pace, duration, energy burned, elevation gained, and average heart rate — the summary figures stored as part of the workout record itself
-* GPS route data recorded with the workout, used to draw a map in the workout
-  detail view
+* Distance, pace, energy burned, elevation gained, and average heart rate — the summary figures stored with the workout record
+* GPS route data recorded with the workout, used to draw a map in the workout detail view
 
-When you first enable this, the App imports a recent window of workouts and keeps up with new ones from then on. You can import further back at any time — six months, one year, two years, or your whole history — from the App's settings.
+When you first enable this, the App imports a recent window of workouts and keeps up with new ones from then on. You can import further back from the App's settings.
 
-### 4.4 Inactive features
-The App contains dormant code for a nutrition-tracking feature that is not reachable in this version. It has no interface, creates no records, requests no permissions, and neither reads from nor writes to Apple Health. It is mentioned here only for completeness.
-### 4.5 App settings and state
-* Accent color, selected background image (a copy is stored inside the app's own storage), base currency
-* Onboarding completion state and the version number of the Terms you accepted
-* Notification and widget preferences
-* Whether app lock is enabled, and after how long the app re-locks. This is a single on/off setting. No biometric information is stored with it.
-### 4.6 What the app does not handle
-The app does not ask for, and has no ability to obtain:
-* Your name, email address, phone number, or date of birth
-* Any bank, card, or payment credentials
-* Contacts, calendars, photos other than a background image you explicitly pick, microphone, or camera. The optional app lock uses Face ID or Touch ID, but this does not give the App access to the camera — see Section 8.2.
-* Any health or fitness data beyond the workout records described in Section 4.3. The App does not read steps, sleep, weight, blood glucose, menstrual or reproductive health, mental-health entries, medical records, or any other Health category, and does not write anything into Apple Health
+### 4.5 Insights and Apple Intelligence
+
+* The iPhone App can write weekly and monthly recaps, spending heads-ups and nudges into an in-app inbox. They are computed on your iPhone and stored in a local file there; they are not synced.
+* On devices that support Apple Intelligence and have it turned on, the Apps use Apple's on-device language model. On the iPhone it writes a short summary of each recap and answers questions you ask about a recap. On the Mac it answers questions you ask about your spending, turns searches you type into filters, and reviews repeated purchases to point out ones worth a look. The data needed for that is processed by the model on your device. Your questions and answers are not sent to me, and the Apps do not send them to Apple or any other AI service.
+* What you can switch off: on the Mac, the review of repeated purchases has its own switch in Settings; questions and searches run only when you use them. On the iPhone, recap summaries are written automatically while Apple Intelligence is on — switch off weekly and monthly recaps in the App's settings, or Apple Intelligence in iOS Settings, to stop them.
+* Purchase patterns you dismiss are remembered (as a short key and a name) so they are not flagged again; this list is synced like your other data.
+
+### 4.6 App settings and state
+
+* Theme and accent color (synced between your devices), background, appearance (light / dark / automatic), base currency
+* Which version of the Terms you accepted and when, recorded separately on each device
+* A single yes/no flag in your iCloud key-value storage recording that the iPhone App has already created its starter categories, so a reinstall does not create them twice
+* Notification, recap, widget, menu bar and feature preferences
+* Whether the iPhone app lock is enabled, and after how long it re-locks. No biometric information is stored with it.
+* Workout figures and period totals shown by widgets and Live Activities, written to a shared container on your iPhone that only the App and its widgets can read
+
+### 4.7 Files you create
+
+* Backups (iPhone): a backup file of your data that you create in Settings and save or share where you choose. Backup files are not encrypted by the App.
+* Exports (iPhone): CSV files of expenses, and your training as a CSV file or a PDF report.
+* Exports (Mac): PDF reports and CSV transaction lists.
+* Training exports include the workouts you choose, and that can include workouts imported from Apple Health with their distance, pace, energy burned and average heart rate. That is health data: once you share or save the file, it is outside the App and outside Apple Health's protections.
+* Restoring and importing (iPhone): when you restore a backup or import a CSV file, the App reads only the file you pick and adds its contents to your data, which is then synced like any other entry.
+
+These files contain your data. They are created only when you ask, saved or shared only where you choose, and never sent anywhere by the Apps on their own.
+
+### 4.8 Inactive features
+
+The iPhone App contains dormant code for a nutrition-tracking feature (including food barcode lookup) and an optional AI budget assistant that are not reachable in this version. They have no interface, create no records, request no permissions, and make no network requests. They are mentioned here only for completeness. If either is activated in a future version, this policy will be updated first.
+
+### 4.9 What the apps do not handle
+
+The Apps do not ask for, and have no ability to obtain:
+
+* Your name, email address, phone number, or date of birth (the tax estimate uses children's birth years only if you enter them)
+* Any bank, card, or payment credentials. The Apps never connect to your bank.
+* Contacts, calendars, your photo library, microphone, or camera. The iPhone app lock uses Face ID or Touch ID, but this does not give the App access to the camera — see Section 8.2.
+* Any health or fitness data beyond the workout records described in Section 4.4. The Apps do not read steps, sleep, weight, blood glucose, menstrual or reproductive health, mental-health entries, medical records, or any other Health category, and do not write anything into Apple Health.
 * Advertising identifiers (IDFA), device fingerprints, or any cross-app or cross-site tracking
 
 ## 5. Where your data is stored
-### 5.1 On your device
-Data is stored in a local database inside the app's sandboxed container, protected by iOS file-level encryption and your device passcode/biometrics. If you have a passcode set, the data is encrypted at rest while the device is locked.
+
+### 5.1 On your devices
+
+Data is stored in a local database inside each App's sandboxed container, protected by the operating system's file encryption (iOS data protection with your passcode; on the Mac, FileVault if you have it turned on). Mac-only data (import rules, tax estimates, some settings) is stored in the Mac App's own sandboxed settings.
+
 ### 5.2 In your iCloud account
-Sync is always on in this version of the App. If you are signed in to iCloud on your device and have iCloud Drive enabled, the App syncs your data to the private database of your personal iCloud account using Apple's CloudKit.
-If you are not signed in to iCloud, or you have turned iCloud off for this App in iOS Settings, everything stays on the device and nothing is sent anywhere.
+
+If you are signed in to iCloud and iCloud is enabled for the Apps, they sync your data to the private database of your personal iCloud account using Apple's CloudKit. This is how your iPhone and Mac share the same expenses, plans and workouts.
+
+If you are not signed in to iCloud, or you have turned iCloud off for an App, everything stays on that device and nothing is sent anywhere.
+
 Key points, stated precisely:
-* The data is stored in your iCloud account, under your Apple Account. It counts against your iCloud storage quota.
+
+* The data is stored in your iCloud account, under your Apple Account, and counts against your iCloud storage.
 * I have no access to it. Apple's private CloudKit database is scoped to the individual user; the developer of an app cannot read, export, or delete the contents of any user's private database.
-* Apple encrypts this data in transit and at rest. If you have Advanced Data Protection enabled on your Apple Account, CloudKit app data is end-to-end encrypted and Apple does not hold the keys. If you do not have Advanced Data Protection enabled, Apple holds the encryption keys and can in principle access the data, including in response to a lawful request. This is a property of iCloud, not of this app.
-* Apple may store iCloud data on servers in multiple countries, including outside Switzerland and the EU/EEA. See Apple's privacy documentation for details.
+* Apple encrypts this data in transit and at rest. If you have Advanced Data Protection enabled, CloudKit app data is end-to-end encrypted and Apple does not hold the keys. Otherwise Apple holds the encryption keys and can in principle access the data, including in response to a lawful request. This is a property of iCloud, not of the Apps.
+* Apple may store iCloud data on servers in multiple countries, including outside Switzerland and the EU/EEA.
+* To learn that something changed on another device, the Apps receive silent signals from Apple's push notification service. These contain no content; the changes themselves are then fetched from your iCloud account.
+
 ### 5.3 Turning iCloud sync off
-Sync follows your system-level iCloud settings. To stop it:
-Settings → your name → iCloud → Saved to iCloud / See All → Improve: Budget, Habits & More → turn off.
-If you turn sync off, the app keeps working with the data already on that device. Changes made afterwards will not sync to your other devices, and already-synced data will remain in iCloud until you delete it.
-Note: this app does not offer an in-app switch for iCloud sync. Sync is handled entirely through the system iCloud settings above. This is intentional — an in-app toggle that silently detached the local database from the sync container would be a reliable way to lose data.
+
+Sync follows your system iCloud settings:
+
+* iPhone: Settings → your name → iCloud → Saved to iCloud / See All → Improve → turn off.
+* Mac: System Settings → your name → iCloud → Saved to iCloud / See All → Improve → turn off.
+
+If you turn sync off, the App keeps working with the data already on that device. Changes made afterwards do not sync, and already-synced data remains in iCloud until you delete it (Section 10).
+
+There is intentionally no in-app switch for sync: an in-app toggle that silently detached the local database from the sync container would be a reliable way to lose data.
 
 ### 5.4 Health and workout data
-Workout and health data is split into two kinds, and they are stored differently.
 
-**Workouts you log in the App** (for example strength sessions) are stored like
-everything else: on your device, and synced to your private iCloud account as
-described above.
+Workout data comes in two kinds, stored differently.
 
-**Workouts read from Apple Health** (runs, swims, hikes, and their routes) are
-stored **only on your device**. The App never syncs them to iCloud and never
-sends them anywhere. This is deliberate, and Apple requires it: health data
-obtained through HealthKit may not be stored in iCloud.
+Workouts you log in the App (for example strength sessions) are stored like everything else: on your devices, and synced through your private iCloud account — which is how they appear on the Mac.
 
-**You do not lose these when you change device.** Apple Health has its own
-iCloud sync, which is on by default and is separate from this App. As long as it
-stays on, your workouts are already on your new device in the Health app, and
-the App imports them again. What the App holds is a local copy of something
-Apple is storing for you — not the only copy.
+Workouts imported from Apple Health are stored ONLY on your iPhone and are not synced, because Apple does not permit health data to be stored in iCloud by apps. They never appear on the Mac. They are removed if you delete the iPhone App or delete them individually. Changing iPhone does not lose them: Apple Health has its own iCloud sync, and the App imports from it again on the new device. The only way they leave the App is a training export you create yourself (Section 4.7).
 
-Two limits on that, stated plainly:
+## 6. What data I actually receive
 
-* On a new device the App imports a recent window of workouts, not your entire
-  history, so older sessions may not reappear straight away. They are still in
-  Apple Health, and you can pull them back in from the App's settings by
-  choosing a longer import range.
-* If you turn Apple Health's own iCloud sync off, workouts recorded on one
-  device will not reach another at all. That setting is in Settings → your name
-  → iCloud → Health, and is outside this App's control.
+To be absolutely clear about what I hold:
 
-## 6. What I actually receive
-To be explicit about the small amount of information that does reach me:
+I do not receive any of your data. Not your expenses, budgets, plans, tax answers, bank statements, workouts, health data, or locations. Not encrypted, not hashed, not anonymised. Nothing goes to any server I control. I have no backend, no database of user data, and no ability to access your iCloud account.
 
-| Source | What I get | When |
-|---|---|---|
-| App Store Connect | Aggregate, anonymised metrics: downloads, sessions, crashes, device/OS mix, country | Always, from Apple. No individual users identifiable. |
-| Crash & performance logs | Diagnostic reports via Apple, only if you have enabled Settings → Privacy & Security → Analytics & Improvements → Share With App Developers | Only with your opt-in |
-| TestFlight feedback | Your email address, screenshot, comment, and device details — only if you submit feedback from within TestFlight | Only when you send it |
-| Support email | Whatever you choose to put in the message | Only when you write to me |
-| App Store reviews | Your public review and nickname | Only when you post one |
+The only information I receive is:
 
-I do not receive your habits, expenses, workouts, health data, locations, or any of the content described in Section 4 — ever, through any of the above.
+* Support emails that you send me: support@cedric-bauer.ch
+* Optional: aggregate, non-identifying crash reports and usage metrics from Apple (see Section 6.2)
+* Optional: feedback and diagnostics you submit via TestFlight (see Section 6.3)
 
-## 7. Network requests and third parties
-### 7.1 Exchange rates
-For currency conversion, the app requests published reference exchange rates from the Frankfurter API (api.frankfurter.dev), a free, open-source service that republishes European Central Bank reference rates.
-* What is sent: currency codes (for example CHF, EUR) and a date. Your device's IP address is visible to that service, as it is with any HTTP request.
-* What is not sent: amounts, descriptions, categories, locations, device identifiers, or anything else about you or your expenses.
-* Rates are cached on device so the app does not need to contact the service repeatedly.
-* Rates are indicative reference rates, not the rate your bank or card issuer used. See the Terms.
-### 7.2 Apple
-The app relies on Apple's platform services: iCloud/CloudKit (sync), HealthKit (reading workouts you have allowed), MapKit (drawing maps), the App Store and TestFlight (distribution), local notifications, WidgetKit, Siri and Shortcuts via App Intents. Your relationship with Apple for these is governed by Apple's terms and privacy policy.
-### 7.3 No reverse geocoding
-The App does not send location coordinates to any geocoding or address- lookup service. Country names are determined on your device from map boundary data bundled inside the App.
-Map views — both the expense map and the route map on a workout — draw using Apple's map imagery. That involves requesting map tiles for the area you are looking at, which is a normal request to Apple; your stored expense records, workouts, and route coordinates are not part of it. Routes are drawn on your device from data held on your device.
-### 7.4 What is not present
-The app contains no third-party analytics SDK, crash reporter, advertising network, attribution/SDK tracker, social login, or AI/large-language-model service. Nothing you type is sent to any model for processing.
+### 6.1 Support correspondence
 
-## 8. Permissions the app may request
-Every one of these is optional. Denying any of them leaves the rest of the app functional; the specific feature is simply unavailable.
+If you email support@cedric-bauer.ch, I receive and read your message and any attachments — including anything you choose to paste, such as PDF reader details. I keep support emails to respond to you, fix bugs, and understand how the Apps are used, and typically delete them within 12 months.
 
-| Permission | Why | If you deny |
-|---|---|---|
-| Location (While Using the App) | To tag an expense with the place it happened, and to show tagged expenses on a map | Expenses are saved without a location; the map shows only entries tagged previously |
-| Photo Library | To let you choose a background image. A copy is stored in the app's own storage; the app does not scan, index, or upload your library | You keep the bundled backgrounds |
-| Notifications | Reminders and confirmations for habits and expense logging | No reminders |
-| Siri & Shortcuts | To run app actions from Shortcuts or Siri | Shortcuts integration is unavailable |
-| Face ID / Touch ID | To unlock the App, if you turn on app lock | App lock stays off, or you unlock with your device passcode |
-| Apple Health | To import runs, swims, and hikes you recorded elsewhere, and show their routes | Only workouts you log by hand in the App appear |
+### 6.2 App Store metrics
 
-You can change any of these at any time in Settings → Improve: Budget, Habits & More.
-### 8.1 About location access
+The Apps send no analytics of their own. Apple provides developers with aggregate, non-identifying metrics — crash reports if you have chosen to share them with developers, installs, updates, deletions, active devices, device types and system versions. I use them to fix bugs and decide what to build. I do not use any analytics SDK, IDFA, or device fingerprinting.
 
-The App only requests location access **while you are using it**. It has no
-background location permission and cannot read your location when it is closed.
+### 6.3 TestFlight feedback
 
-* Your location is read only at the moment you create or edit an expense.
-  Nothing else triggers a location read.
-* The App does not track your movements, does not monitor when you enter or
-  leave places, and keeps no location history beyond the individual points
-  attached to expenses you saved.
-* If an expense is logged automatically in the background — for example by a
-  Shortcuts automation you set up — it is saved **without** a location. You can
-  add one later by opening the expense and editing it.
-* As stated in Section 7.3, coordinates never leave your device for geocoding,
-  and as stated in Section 5, they are stored only on your device and in your
-  own iCloud account.
+If you use a TestFlight beta, you may choose to send feedback, screenshots and diagnostics through TestFlight, which Apple shares with me. I use them to fix bugs and delete my copies once issues are resolved.
 
-You can revoke location access at any time in Settings → Improve: Budget, Habits & More → Location.
-Everything else in the App keeps working.
+## 7. Outbound network requests
 
-### 8.2 App lock and biometrics
+### 7.1 Currency exchange rates
 
-You can optionally require Face ID, Touch ID, or your device passcode to open
-the App.
+When you record or import an amount in a currency other than your base currency, or change your base currency, the Apps request the daily reference rate published by the European Central Bank from a public exchange-rate service.
 
-This uses Apple's system authentication. The App asks iOS to verify that it is
-you, and iOS answers with nothing more than **yes or no**.
+* Sent: only the two currency codes (e.g. "EUR", "CHF"). No amounts, no personal data.
+* Server: the Frankfurter API (api.frankfurter.app), a free, open-source service run independently of me. It runs behind Cloudflare, a US company, for caching and protection against attacks. The Frankfurter project states that it does not log personal data, IP addresses or request URLs.
+* Frequency: at most about once per currency pair per day; rates are cached on the device for 24 hours.
+* Stored: the rate is stored with your expense, so you keep a record of the rate applied.
 
-- Your face or fingerprint data never leaves the Secure Enclave on your device.
-  It is not available to the App, is not stored by the App, and is not synced,
-  transmitted, or shared with anyone.
-- The App does not receive images, scans, templates, or any other biometric
-  information — only the success or failure result.
-- Turning app lock on or off changes nothing about how your data is stored or
-  synced. It is a lock on the door of the App, not a change to the data behind
-  it.
-- If biometric authentication is unavailable or fails, you can unlock the App
-  with your device passcode.
+Your IP address is transmitted, as with any internet request, but the service has no relationship with the Apps and no other knowledge of you. Without a connection, the Apps use the last cached rate.
 
-**What app lock does not cover.** Home screen widgets and notifications from
-this App are drawn by iOS outside the App, and are not hidden by app lock. If
-you would rather they did not show figures, remove the widget or turn off
-notification previews in iOS Settings.
+### 7.2 Maps and place names (iPhone)
 
-### 8.3 Apple Health and workout data
+* Map tiles: the spending map and workout route maps use Apple Maps. To draw them, your iPhone requests map images for the area being shown from Apple.
+* Place names (optional, off by default): if you turn on Settings → Budget → "Show town names on the map", the App asks Apple's geocoding service for the town at the centre of each area of your tagged expenses, to label it. The request contains those coordinates — not your expense amounts or descriptions. Results are kept only while the App is open. With the setting off, areas are numbered and no coordinates are sent for this.
 
-If you allow it, the App reads workouts from Apple Health so that runs, swims,
-and hikes you recorded on a watch or in another app appear alongside the
-sessions you log here.
+These requests go to Apple and are governed by Apple's Privacy Policy.
 
-* **You choose what to share, in Apple's own screen.** HealthKit permission is
-  granted per data type, in a sheet drawn by iOS — not by this App. You can
-  allow some types and refuse others.
-* **Read-only.** The App reads workouts. It does not write anything into Apple
-  Health, and does not modify or delete what is there.
-* **Workouts only — one permission, nothing else.** The App requests read
-  access to the Workouts category and nothing more. It does not request steps,
-  sleep, weight, heart rate, reproductive health, mental-health entries, or
-  medical records as categories, and has no ability to read them.
-* **Why you still see a heart rate.** A workout record carries its own summary
-  figures — distance, pace, calories, elevation, and average heart rate for that
-  session — and the App reads those from the workout itself. It does **not**
-  have access to your heart rate as a data category, which means it cannot see
-  your resting heart rate, any reading taken outside a workout, or the
-  beat-by-beat detail within one. It sees the session average, and only for
-  workouts you have allowed it to import.
-* **Nothing is read live.** The App reads workouts that have already been
-  recorded and saved. It does not follow a workout in progress, does not monitor
-  your heart rate, movement, or location as they happen, and has no Apple Watch
-  app.
-* **You choose how far back to import.** When you first turn the feature on, the
-  App imports a recent window rather than your whole history, so that enabling it
-  is quick. From the App's settings you can import further back — six months, one
-  year, two years, or everything — whenever you want.
-* **Background import.** So that new workouts appear without you having to open
-  the App and wait, iOS may wake the App briefly in the background when a new
-  workout is recorded. It reads that workout and stops. Nothing is transmitted.
-* **This is not location access.** Route coordinates come from Apple Health
-  together with the workout, not from the location permission described in
-  Section 8.1. Section 8.1 remains accurate: the App cannot read your live
-  location when it is closed.
-* **Stored locally only**, as described in Section 5.4, and never synced by the
-  App.
+### 7.3 Notifications
 
-**To revoke it:** Health app → your profile → Privacy & Security → Apps →
-Improve: Budget, Habits & More. Or Settings → Privacy & Security → Health → Improve: Budget, Habits & More. Turning
-access off stops new imports; workouts already imported stay in the App until
-you delete them there.
+Rest-timer alerts, workout import notices, Apple Pay logging prompts, recaps and spending heads-ups are local notifications scheduled on your iPhone. They do not use a push service and involve no network request. Each kind can be switched off in the App's settings or in iOS Settings.
 
-One quirk of HealthKit worth knowing: for privacy reasons, iOS does not tell an
-app whether read access was refused or simply had nothing to return. If you deny
-access, the App cannot detect that — it just sees no workouts.
+### 7.4 Links you open
+
+Links you choose to open — for example the iCloud link to the optional Apple Pay Shortcut, or a video link you attached to an exercise — open in your browser, the Shortcuts app or the app the link belongs to, and are governed by those services. The App does not load anything from those links by itself.
+
+## 8. Permissions and how they are used
+
+### 8.1 Location (iPhone)
+
+If you enable location tagging, the App reads your location while it is open and you are creating or editing an expense, and stores the coordinates with the expense.
+
+* While open only: the App does not track you in the background.
+* Synced like your other data (Section 5), and shown on the spending map.
+* Town names for map areas are looked up with Apple only if you turn that on (Section 7.2).
+* You can turn it off: Settings → Privacy & Security → Location Services → Improve → Never, or disable location tagging in the App.
+
+### 8.2 Face ID / Touch ID (iPhone)
+
+If you enable app lock, the App asks iOS to authenticate you with Face ID, Touch ID, or your passcode.
+
+* The App receives only a success or failure result, never biometric data.
+* Biometric processing happens entirely in your device's secure hardware.
+* App lock is a convenience feature, not a security guarantee. It does not encrypt your data, does not protect it from someone with access to your unlocked device, and does not hide widgets, Live Activities, or notification previews.
+
+### 8.3 Apple Health (iPhone)
+
+The App can import workout data from Apple Health. This is optional and requires your explicit permission.
+
+* Read-only: the App never writes to Apple Health.
+* Stored on your iPhone only, and never synced or sent anywhere by the App (Section 5.4). They leave the App only in a training export you create yourself (Section 4.7).
+* Nothing is read live: the App reads workouts that have already been saved. It does not follow a workout in progress or monitor your heart rate, movement, or location.
+* Background import: iOS may wake the App briefly when a new workout is saved, so it can read that workout. Nothing is transmitted.
+* Routes come from Apple Health with the workout, not from the location permission in Section 8.1.
+* To revoke: Health app → your profile → Privacy & Security → Apps → Improve, or Settings → Privacy & Security → Health → Improve. Workouts already imported stay in the App until you delete them there.
+
+For privacy reasons iOS does not tell apps whether read access was refused; if you deny access, the App simply sees no workouts.
+
+### 8.4 Files (Mac)
+
+The Mac App is sandboxed. It can read a file only when you choose it (or drop it) for import, and write a file only where you choose to save an export. It has no general access to your files.
+
+### 8.5 Shortcuts, Siri and the Apple Pay automation (iPhone)
+
+* The iPhone App offers actions to the Shortcuts app and Siri, such as adding an expense. They run only when you or an automation you set up starts them.
+* If you install the optional Apple Pay Shortcut and create the automation for it, iOS runs it after each Apple Pay payment and hands the App the shop name, amount and currency. The App then shows a notification so you can log the expense. The App never reads your Wallet, cards, or transaction history itself.
+* You can stop it at any time by deleting the automation or the Shortcut in the Shortcuts app.
 
 ## 9. Legal bases for processing (GDPR Article 6)
-Because the app processes your data locally and in your own iCloud account rather than on my infrastructure, my role as controller is limited. Where the GDPR applies, the bases are:
-* Article 6(1)(b) — performance of a contract: processing your entries on your device is what the app is for and what you asked it to do.
-* Article 6(1)(a) — consent: optional permissions (location, photo library, notifications), and opt-in sharing of crash diagnostics. Withdrawable at any time in iOS Settings, with no effect on prior processing.
-* Article 6(1)(f) — legitimate interests: aggregate, non-identifying App Store metrics used to fix bugs and decide what to build. You can object using the contact address above.
-Under the Swiss Federal Act on Data Protection (FADP/nFADP), processing of personal data by a private person is permitted subject to the principles of lawfulness, good faith, proportionality, purpose limitation, accuracy and security, which this app is designed around.
 
-### Health data (GDPR Article 9)
-Workout and health data is "special category" data under Article 9 of the GDPR
-and needs a stronger basis than ordinary data. That basis is **Article 9(2)(a),
-your explicit consent**, given through Apple's HealthKit permission screen when
-you choose which data to share. You can withdraw it at any time using the steps
-in Section 8.3, with no effect on processing that already happened.
+Because the Apps process your data on your devices and in your own iCloud account rather than on my infrastructure, my role as controller is limited. Where the GDPR applies, the bases are:
 
-I want to be precise about what my role is here: I do not receive this data, do
-not host it, and cannot access it. It is read from Apple Health on your device
-and stays on your device.
+* Article 6(1)(b) — performance of a contract: processing your entries and imports on your devices is what the Apps are for and what you asked them to do.
+* Article 6(1)(a) — consent: optional permissions (location, Apple Health, notifications), optional features (Apple Intelligence features, location tagging, town names on the map), and opt-in sharing of crash diagnostics. Withdrawable at any time in the App or system settings, with no effect on prior processing.
+* Article 6(1)(f) — legitimate interests: aggregate, non-identifying Apple metrics used to fix bugs and decide what to build, and handling support requests. You can object using the contact address above.
 
-Biometric authentication is different, and does not create special category data processing under
-GDPR Article 9. Biometric information is processed solely by your device's
-operating system for the purpose of unlocking it; the App receives only a
-success or failure result and at no point processes biometric data itself.
+Under the Swiss Federal Act on Data Protection (FADP), processing is carried out in line with the principles of lawfulness, good faith, proportionality, purpose limitation, accuracy and security, which the Apps are designed around.
+
+### 9.1 Health data (GDPR Article 9)
+
+Workout data read from Apple Health is special category data under Article 9 of the GDPR. The basis is ARTICLE 9(2)(A), YOUR EXPLICIT CONSENT, given through Apple's HealthKit permission screen. You can withdraw it at any time (Section 8.3). I do not receive this data, do not host it, and cannot access it; it stays on your iPhone unless you export it yourself.
+
+Biometric authentication does not involve processing of biometric data by the App: it receives only a success or failure result from the operating system.
 
 ## 10. How long data is kept
-* On your device: until you delete it in the app, or delete the app. Deleting the app removes its local database, including every workout imported from Apple Health.
-* Workouts in Apple Health: **unaffected**. Deleting this App, or a workout inside it, does not touch the original record in Apple Health. To remove it there, use the Health app.
-* In iCloud: until you delete it. Important — deleting the app does not delete your iCloud data. To remove it, go to Settings → your name → iCloud → Manage Account Storage → Improve: Budget, Habits & More → Delete Data, or disable iCloud for the app and delete the data there.
-* Support emails: kept as long as needed to deal with the request, then deleted, typically within 12 months.
-* TestFlight feedback: retained by Apple according to Apple's policies; I delete my copies once the underlying issue is resolved.
+
+* On your devices: until you delete it in the App, or delete the App. Deleting the iPhone App also removes every workout imported from Apple Health, the insights inbox and widget data. Deleting the Mac App removes its local data; Mac-only settings such as import rules and tax estimates may remain in your user Library until you delete them there or remove them in the App first.
+* Workouts in Apple Health: unaffected by anything you do in the Apps.
+* In iCloud: until you delete it. Deleting the Apps does not delete your iCloud data. To remove it: Settings → your name → iCloud → Manage Account Storage (on the Mac: System Settings → your name → iCloud → Manage) → Improve → Delete Data.
+* Imported statement files: not kept at all (Section 4.2).
+* Support emails: as long as needed to handle the request, typically up to 12 months.
+* TestFlight feedback: retained by Apple under its policies; I delete my copies once the issue is resolved.
+
 I do not hold backups of your content, because I never have your content.
 
 ## 11. Your rights
+
 Under the GDPR and the Swiss FADP you have the right to access, rectify, erase, restrict, port, and object to the processing of your personal data.
-In practice, for this app, you exercise all of these directly, yourself:
-* Access and portability: your data is on your device and visible to you in the App at all times, and is included in your encrypted iOS device backup. Workouts read from Apple Health can also be exported from the Health app itself.
-* Rectification: edit any entry in the app.
-* Erasure: delete entries in the app, delete the app, and delete the iCloud data as described in Section 10.
-* Objection / withdrawal of consent: revoke permissions in iOS Settings.
-For the limited data I do hold (Section 6 — support correspondence, TestFlight feedback), write to support@cedric-bauer.ch and I will respond within one month.
+
+In practice, you exercise these directly, yourself:
+
+* Access and portability: your data is visible in the Apps at all times; export it as CSV, PDF or a backup file, and Apple Health data from the Health app.
+* Rectification: edit any entry in the Apps.
+* Erasure: delete entries, delete the Apps, and delete the iCloud data as described in Section 10.
+* Objection / withdrawal of consent: revoke permissions or switch features off in the App or system settings.
+
+For the limited data I do hold (Section 6), write to support@cedric-bauer.ch and I will respond within one month.
+
 You also have the right to lodge a complaint with a supervisory authority:
+
 * Switzerland: Federal Data Protection and Information Commissioner (FDPIC), Feldeggweg 1, 3003 Bern — edoeb.admin.ch
 * EU/EEA: the data protection authority in your country of residence.
 
 ## 12. Children
-This app is not directed at children and does not knowingly process data from anyone under 13 years of age. This matters more for the workout features than the rest of the App, because health data is sensitive; Apple Health is itself age-restricted, and a child's Health access is controlled through Screen Time and Family Sharing. It contains no advertising, no social features, no user-to-user communication, and no external links to user-generated content.
-If you believe a child has used the app in a way that concerns you, note that all data is on that child's device and in that Apple Account; you can remove it using the steps in Section 10.
+
+The Apps are not directed at children and do not knowingly process data from anyone under 13. They contain no advertising, no social features, no user-to-user communication, and no links to user-generated content. Apple Health is itself age-restricted, and a child's Health access is controlled through Screen Time and Family Sharing.
+
+If you believe a child has used the Apps in a way that concerns you, all data is on that child's devices and in that Apple Account; you can remove it using the steps in Section 10.
 
 ## 13. International transfers
+
 I do not transfer your data anywhere, because I do not receive it. Transfers that do occur are between you and third parties:
-* Apple/iCloud: Apple operates a global infrastructure and may process data outside Switzerland and the EEA, under its own safeguards.
-* Frankfurter API: the request described in Section 7.1 reaches a server which may be located outside Switzerland and the EEA. It carries no personal data other than the IP address inherent to any internet request.
+
+* Apple (iCloud, Apple Maps and geocoding, Apple Intelligence model downloads and updates): Apple operates a global infrastructure and may process data outside Switzerland and the EEA, under its own safeguards.
+* Frankfurter API and Cloudflare: the request in Section 7.1 may be handled by servers outside Switzerland and the EEA, including in the United States. It carries no personal data other than the IP address inherent to any internet request.
 
 ## 14. Security
+
 * No central database exists, so there is no server for an attacker to breach.
-* Local data is protected by the iOS sandbox and device encryption.
+* Local data is protected by the operating system's sandbox and device encryption.
 * Sync data is protected by Apple's iCloud security, including end-to-end encryption if you enable Advanced Data Protection.
 * Network requests use HTTPS.
-* Health data never enters the network path at all: it is read from Apple Health on your device and stays there.
-Your part: use a device passcode, keep iOS updated, and do not install the app on a jailbroken device. No system is perfectly secure, and I cannot guarantee the security of data outside my control.
+* The Apps never send health data over the network: it is read from Apple Health on your iPhone and stays there unless you export it yourself.
+* Statement files are read in memory and never stored by the App.
+
+Your part: use a device passcode or login password, turn on FileVault on your Mac, keep your systems updated, store exported files carefully, and do not install the Apps on a jailbroken device. No system is perfectly secure, and I cannot guarantee the security of data outside my control.
 
 ## 15. Changes to this policy
-If this policy changes materially, the version number and effective date at the top will change, and the app will show you the update the next time you open it. Older versions are available on request.
+
+If this policy changes materially, the version number and effective date at the top will change, and each App will show you the update the next time you open it. Older versions are available on request.
 
 ## 16. Contact
+
 Cedric Bauer — support@cedric-bauer.ch
-I read every message, but this is a free app maintained by one person in their own time. Please be patient with response times.
+
+I read every message, but the Apps are free and maintained by one person in their own time. Please be patient with response times.
