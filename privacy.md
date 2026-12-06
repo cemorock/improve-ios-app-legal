@@ -78,11 +78,17 @@ Workouts you log in the iPhone App (shown on the Mac too, through iCloud):
 * Workout plans, cycles, and slot assignments
 * Custom exercises, any notes you add, and video links you attach to exercises
 
+Runs, swims and hikes you log by hand on the iPhone are the exception: they are kept on your iPhone together with the workouts imported from Apple Health, are not synced, do not appear on the Mac, and are not part of the App's backup file.
+
 Workouts read from Apple Health on the iPhone, if you allow it (see Sections 5.4 and 8.3):
 
 * Workout type (for example run, swim, hike), start and end time, and duration
-* Distance, pace, energy burned, elevation gained, and average heart rate — the summary figures stored with the workout record
-* GPS route data recorded with the workout, used to draw a map in the workout detail view
+* Details the recording device stored with the workout: indoor or outdoor, pool or open water, pool length, and the temperature and humidity at the time
+* Distance, pace, energy burned, elevation gained and lost, and heart rate (average, highest, and its course during the workout)
+* GPS route data recorded with the workout, used to draw a map and splits in the workout detail view
+* For the time of each workout only: step count (to show running cadence), the running-form figures an Apple Watch records (running power, stride length, ground contact time and vertical oscillation), and swimming lengths, stroke counts and stroke styles
+
+From these the App works out splits, heart-rate zones and comparisons with your earlier workouts, on your iPhone. It remembers the highest heart rate seen in your workouts as the reference for the zones. Route points and per-workout figures are cached in a local file on your iPhone so the detail view opens quickly; that cache is left out of device backups and rebuilt from Apple Health when needed.
 
 When you first enable this, the App imports a recent window of workouts and keeps up with new ones from then on. You can import further back from the App's settings.
 
@@ -123,7 +129,7 @@ The Apps do not ask for, and have no ability to obtain:
 * Your name, email address, phone number, or date of birth (the tax estimate uses children's birth years only if you enter them)
 * Any bank, card, or payment credentials. The Apps never connect to your bank.
 * Contacts, calendars, your photo library, microphone, or camera. The iPhone app lock uses Face ID or Touch ID, but this does not give the App access to the camera — see Section 8.2.
-* Any health or fitness data beyond the workout records described in Section 4.4. The Apps do not read steps, sleep, weight, blood glucose, menstrual or reproductive health, mental-health entries, medical records, or any other Health category, and do not write anything into Apple Health.
+* Any health or fitness data beyond the workout records and in-workout figures described in Section 4.4. The Apps do not read steps or other activity outside the time of an imported workout, and never read sleep, weight, blood glucose, menstrual or reproductive health, mental-health entries, medical records, or any other Health category, and do not write anything into Apple Health.
 * Advertising identifiers (IDFA), device fingerprints, or any cross-app or cross-site tracking
 
 ## 5. Where your data is stored
@@ -242,7 +248,7 @@ The App can import workout data from Apple Health. This is optional and requires
 
 * Read-only: the App never writes to Apple Health.
 * Stored on your iPhone only, and never synced or sent anywhere by the App (Section 5.4). They leave the App only in a training export you create yourself (Section 4.7).
-* Nothing is read live: the App reads workouts that have already been saved. It does not follow a workout in progress or monitor your heart rate, movement, or location.
+* Nothing is read live: the App reads workouts that have already been saved, and the samples listed in Section 4.4 only for the time of each of those workouts. It does not follow a workout in progress or monitor your heart rate, steps, movement, or location.
 * Background import: iOS may wake the App briefly when a new workout is saved, so it can read that workout. Nothing is transmitted.
 * Routes come from Apple Health with the workout, not from the location permission in Section 8.1.
 * To revoke: Health app → your profile → Privacy & Security → Apps → Improve, or Settings → Privacy & Security → Health → Improve. Workouts already imported stay in the App until you delete them there.

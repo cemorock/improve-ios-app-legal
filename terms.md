@@ -43,7 +43,7 @@ The Apps are personal tools for recording and understanding your own money and t
 * Import bank statements (PDF or CSV) on the Mac, match them with what you already recorded, and correct or add entries
 * Estimate taxable income for Kanton Aargau and the Swiss federal tax (Mac), and plan saving for the tax bill
 * Export reports and transactions as PDF or CSV files (Mac), and expenses and training as CSV files and a PDF training report (iPhone)
-* Plan workouts, log training sessions and sets, and follow progress, records and plan adherence; on the iPhone, optionally import runs and swims from Apple Health
+* Plan workouts, log training sessions and sets, and follow progress, records and plan adherence; on the iPhone, optionally import runs, swims and hikes from Apple Health
 * Use widgets, Live Activities, Shortcuts, Siri, the Action Button and the Mac menu bar for quick access
 * Ask questions about your data and get observations from Apple Intelligence, where your device supports it
 
@@ -77,7 +77,7 @@ Workout plans, suggested exercises and weights, estimated one-rep-max figures, r
 
 TRAINING CARRIES A RISK OF INJURY. You decide what you lift and how you train, and you do so at your own risk. If you are new to exercise, returning from injury or illness, pregnant, or have any medical condition, speak to a doctor or a qualified professional first. Stop if something hurts.
 
-Distances, paces, durations, calories, heart rate and routes of workouts imported from Apple Health come from Apple Health and the device that recorded them. Their accuracy is a property of that device, not of the Apps.
+Distances, paces, durations, calories, heart rate, routes, running-form figures and swim strokes of workouts imported from Apple Health come from Apple Health and the device that recorded them. Their accuracy is a property of that device, not of the Apps. Heart-rate zones are shares of the highest heart rate seen in your workouts, not of a measured maximum, and are only a rough guide.
 
 ### 5.6 Apple Intelligence features
 
